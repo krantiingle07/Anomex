@@ -74,7 +74,7 @@ COLUMNS_ACCESSED (column_id, table_id, column_name)
 ### 1.3 System Architecture Overview
 **High-Level Flow:**
 
-<img src="images/system_architecture_overview.png" alt="Alt text" width="800">
+<img src="frontend/images/system_architecture_overview.png" alt="Alt text" width="800">
 
 **Assignment 1.3:** Draw and explain this architecture in detail.
 
@@ -179,7 +179,7 @@ INSERT INTO users (username, email, department) VALUES
 
 ### 2.2 Project ER Diagram
 
-<img src="images/AnomexER.jpg" alt="ER Diagram" width="1000">
+<img src="frontend/images/AnomexER.jpg" alt="ER Diagram" width="1000">
 
 **Assignment 2.1:** Create your ER diagram using:
 - Draw.io (free tool)
